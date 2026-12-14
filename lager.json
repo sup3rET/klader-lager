@@ -1,10 +1,22 @@
 {
- "updated": "2026-12-14T21:42:36+01:00",
+ "updated": "2026-12-14T22:04:59+01:00",
  "club": "Sundsvalls OK",
  "categories": [
   {
    "id": "all",
    "name": "Alla"
+  },
+  {
+   "id": "otop",
+   "name": "O-Tops & Linnen"
+  },
+  {
+   "id": "tshirt",
+   "name": "T-shirts"
+  },
+  {
+   "id": "outerwear",
+   "name": "Jackor & Västar"
   },
   {
    "id": "other",
@@ -15,9 +27,9 @@
   {
    "id": "5",
    "name": "Battle svart",
-   "category": "other",
-   "img": "",
-   "url": "",
+   "category": "otop",
+   "img": "https://klader.sundsvallsok.se/api/utils/file/download?key=31771516-0d9c-436b-bfb6-6e42cf836b13",
+   "url": "https://clubline.nonamesport.com/sv/produkter/orientering/pro-o-shirt-unisex-ss",
    "price": 369,
    "sizes": {
     "XS": 0,
@@ -30,9 +42,9 @@
   {
    "id": "4",
    "name": "Battle vit",
-   "category": "other",
-   "img": "",
-   "url": "",
+   "category": "otop",
+   "img": "https://klader.sundsvallsok.se/api/utils/file/download?key=8e0ee3ea-e65a-42b5-8a61-ccce3b6279a8",
+   "url": "https://clubline.nonamesport.com/sv/produkter/orientering/pro-o-shirt-unisex-ss",
    "price": 369,
    "sizes": {
     "XS": 0,
@@ -86,9 +98,9 @@
   {
    "id": "8",
    "name": "Linne",
-   "category": "other",
-   "img": "",
-   "url": "",
+   "category": "otop",
+   "img": "uphill t-shirt.png",
+   "url": "https://clubline.nonamesport.com/sv/produkter/friidrott/tech-running-singlet-unisex",
    "price": 299,
    "sizes": {}
   },
@@ -104,9 +116,9 @@
   {
    "id": "2",
    "name": "O-top svart",
-   "category": "other",
-   "img": "",
-   "url": "",
+   "category": "otop",
+   "img": "https://klader.sundsvallsok.se/api/utils/file/download?key=afb8be03-270e-4f1a-af0f-659a96f5e888",
+   "url": "https://clubline.nonamesport.com/sv/produkter/orientering/elite-o-top-unisex-ss",
    "price": 369,
    "sizes": {}
   },
@@ -124,9 +136,9 @@
   {
    "id": "1",
    "name": "O-top vit",
-   "category": "other",
-   "img": "",
-   "url": "",
+   "category": "otop",
+   "img": "https://klader.sundsvallsok.se/api/utils/file/download?key=6fcba404-2492-4009-83ab-bfd529e13c11",
+   "url": "https://clubline.nonamesport.com/sv/produkter/orientering/elite-o-top-unisex-ss",
    "price": 369,
    "sizes": {
     "XXS": 1,
@@ -152,9 +164,9 @@
   {
    "id": "9",
    "name": "Running jacket",
-   "category": "other",
-   "img": "",
-   "url": "",
+   "category": "outerwear",
+   "img": "https://klader.sundsvallsok.se/api/utils/file/download?key=e4bbc848-150c-4b41-87c3-42756e443bea",
+   "url": "https://clubline.nonamesport.com/sv/produkter/orientering/vision-running-jacket-unisex",
    "price": 699,
    "sizes": {
     "150": 1,
@@ -165,9 +177,9 @@
   {
    "id": "6",
    "name": "Running t-shirt",
-   "category": "other",
-   "img": "",
-   "url": "",
+   "category": "tshirt",
+   "img": "https://klader.sundsvallsok.se/api/utils/file/download?key=109edff9-5f69-44a8-87b3-136166065ff0",
+   "url": "https://clubline.nonamesport.com/sv/produkter/orientering/uphill-t-shirt-unisex-ss",
    "price": 269,
    "sizes": {}
   },
@@ -188,9 +200,9 @@
   {
    "id": "10",
    "name": "Running vest",
-   "category": "other",
-   "img": "",
-   "url": "",
+   "category": "outerwear",
+   "img": "https://klader.sundsvallsok.se/api/utils/file/download?key=79aab5aa-24c2-47d5-9ee8-700012c16150",
+   "url": "https://clubline.nonamesport.com/sv/produkter/orientering/vision-running-vest-unisex",
    "price": 549,
    "sizes": {
     "XS": 1,
@@ -210,9 +222,9 @@
   {
    "id": "21",
    "name": "Battle svart",
-   "category": "other",
-   "img": "",
-   "url": "",
+   "category": "otop",
+   "img": "https://klader.sundsvallsok.se/api/utils/file/download?key=31771516-0d9c-436b-bfb6-6e42cf836b13",
+   "url": "https://clubline.nonamesport.com/sv/produkter/orientering/pro-o-shirt-wo-s-ss",
    "price": 369,
    "sizes": {}
   },
@@ -248,9 +260,9 @@
   {
    "id": "19",
    "name": "O-top svart",
-   "category": "other",
-   "img": "",
-   "url": "",
+   "category": "otop",
+   "img": "https://klader.sundsvallsok.se/api/utils/file/download?key=afb8be03-270e-4f1a-af0f-659a96f5e888",
+   "url": "https://clubline.nonamesport.com/sv/produkter/orientering/elite-o-top-wo-s-ss",
    "price": 369,
    "sizes": {
     "L": 1
@@ -259,18 +271,18 @@
   {
    "id": "18",
    "name": "O-top vit",
-   "category": "other",
-   "img": "",
-   "url": "",
+   "category": "otop",
+   "img": "https://klader.sundsvallsok.se/api/utils/file/download?key=6fcba404-2492-4009-83ab-bfd529e13c11",
+   "url": "https://clubline.nonamesport.com/sv/produkter/orientering/elite-o-top-wo-s-ss",
    "price": 369,
    "sizes": {}
   },
   {
    "id": "25",
    "name": "Running jacket",
-   "category": "other",
-   "img": "",
-   "url": "",
+   "category": "outerwear",
+   "img": "https://klader.sundsvallsok.se/api/utils/file/download?key=e4bbc848-150c-4b41-87c3-42756e443bea",
+   "url": "https://clubline.nonamesport.com/sv/produkter/orientering/vision-running-jacket-plus-wo-s",
    "price": 599,
    "sizes": {
     "XXS": 1,
@@ -283,9 +295,9 @@
   {
    "id": "22",
    "name": "Running t-shirt",
-   "category": "other",
-   "img": "",
-   "url": "",
+   "category": "tshirt",
+   "img": "https://klader.sundsvallsok.se/api/utils/file/download?key=109edff9-5f69-44a8-87b3-136166065ff0",
+   "url": "https://clubline.nonamesport.com/sv/produkter/orientering/uphill-t-shirt-wo-s-ss",
    "price": 269,
    "sizes": {}
   },
@@ -307,9 +319,9 @@
   {
    "id": "26",
    "name": "Running vest",
-   "category": "other",
-   "img": "",
-   "url": "",
+   "category": "outerwear",
+   "img": "https://klader.sundsvallsok.se/api/utils/file/download?key=79aab5aa-24c2-47d5-9ee8-700012c16150",
+   "url": "https://clubline.nonamesport.com/sv/produkter/orientering/vision-running-vest-wo-s",
    "price": 549,
    "sizes": {}
   },
