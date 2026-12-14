@@ -1,0 +1,483 @@
+{
+ "updated": "2026-12-14T21:42:36+01:00",
+ "club": "Sundsvalls OK",
+ "categories": [
+  {
+   "id": "all",
+   "name": "Alla"
+  },
+  {
+   "id": "other",
+   "name": "Övrigt"
+  }
+ ],
+ "products": [
+  {
+   "id": "5",
+   "name": "Battle svart",
+   "category": "other",
+   "img": "",
+   "url": "",
+   "price": 369,
+   "sizes": {
+    "XS": 0,
+    "S": 0,
+    "M": 2,
+    "L": 2,
+    "XL": 1
+   }
+  },
+  {
+   "id": "4",
+   "name": "Battle vit",
+   "category": "other",
+   "img": "",
+   "url": "",
+   "price": 369,
+   "sizes": {
+    "XS": 0,
+    "S": 1
+   }
+  },
+  {
+   "id": "14",
+   "name": "Breeze shirt",
+   "category": "other",
+   "img": "",
+   "url": "",
+   "price": null,
+   "sizes": {
+    "M": 1
+   }
+  },
+  {
+   "id": "12",
+   "name": "Elite jacket",
+   "category": "other",
+   "img": "",
+   "url": "",
+   "price": 999,
+   "sizes": {
+    "S": 0
+   }
+  },
+  {
+   "id": "16",
+   "name": "Elite vest",
+   "category": "other",
+   "img": "",
+   "url": "",
+   "price": null,
+   "sizes": {
+    "L": 1
+   }
+  },
+  {
+   "id": "13",
+   "name": "Gammal cykeltröja",
+   "category": "other",
+   "img": "",
+   "url": "",
+   "price": null,
+   "sizes": {
+    "M": 1
+   }
+  },
+  {
+   "id": "8",
+   "name": "Linne",
+   "category": "other",
+   "img": "",
+   "url": "",
+   "price": 299,
+   "sizes": {}
+  },
+  {
+   "id": "7",
+   "name": "Linne (gamla design)",
+   "category": "other",
+   "img": "",
+   "url": "",
+   "price": null,
+   "sizes": {}
+  },
+  {
+   "id": "2",
+   "name": "O-top svart",
+   "category": "other",
+   "img": "",
+   "url": "",
+   "price": 369,
+   "sizes": {}
+  },
+  {
+   "id": "3",
+   "name": "O-top svart lång ärm",
+   "category": "other",
+   "img": "",
+   "url": "",
+   "price": 419,
+   "sizes": {
+    "M": 0
+   }
+  },
+  {
+   "id": "1",
+   "name": "O-top vit",
+   "category": "other",
+   "img": "",
+   "url": "",
+   "price": 369,
+   "sizes": {
+    "XXS": 1,
+    "S": 1,
+    "M": 1
+   }
+  },
+  {
+   "id": "17",
+   "name": "Retro jacket",
+   "category": "other",
+   "img": "",
+   "url": "",
+   "price": null,
+   "sizes": {
+    "XS": 1,
+    "S": 1,
+    "M": 1,
+    "L": 1,
+    "XL": 1
+   }
+  },
+  {
+   "id": "9",
+   "name": "Running jacket",
+   "category": "other",
+   "img": "",
+   "url": "",
+   "price": 699,
+   "sizes": {
+    "150": 1,
+    "XXS": 1,
+    "XS": 0
+   }
+  },
+  {
+   "id": "6",
+   "name": "Running t-shirt",
+   "category": "other",
+   "img": "",
+   "url": "",
+   "price": 269,
+   "sizes": {}
+  },
+  {
+   "id": "15",
+   "name": "Running t-shirt old",
+   "category": "other",
+   "img": "",
+   "url": "",
+   "price": 269,
+   "sizes": {
+    "150": 1,
+    "XS": 1,
+    "S": 4,
+    "M": 3
+   }
+  },
+  {
+   "id": "10",
+   "name": "Running vest",
+   "category": "other",
+   "img": "",
+   "url": "",
+   "price": 549,
+   "sizes": {
+    "XS": 1,
+    "M": 7,
+    "L": 1
+   }
+  },
+  {
+   "id": "11",
+   "name": "Wind jacket",
+   "category": "other",
+   "img": "",
+   "url": "",
+   "price": 699,
+   "sizes": {}
+  },
+  {
+   "id": "21",
+   "name": "Battle svart",
+   "category": "other",
+   "img": "",
+   "url": "",
+   "price": 369,
+   "sizes": {}
+  },
+  {
+   "id": "20",
+   "name": "Battle vit",
+   "category": "other",
+   "img": "",
+   "url": "",
+   "price": 369,
+   "sizes": {}
+  },
+  {
+   "id": "24",
+   "name": "Linne",
+   "category": "other",
+   "img": "",
+   "url": "",
+   "price": 299,
+   "sizes": {}
+  },
+  {
+   "id": "23",
+   "name": "Linne (gamla design)",
+   "category": "other",
+   "img": "",
+   "url": "",
+   "price": null,
+   "sizes": {
+    "L": 1
+   }
+  },
+  {
+   "id": "19",
+   "name": "O-top svart",
+   "category": "other",
+   "img": "",
+   "url": "",
+   "price": 369,
+   "sizes": {
+    "L": 1
+   }
+  },
+  {
+   "id": "18",
+   "name": "O-top vit",
+   "category": "other",
+   "img": "",
+   "url": "",
+   "price": 369,
+   "sizes": {}
+  },
+  {
+   "id": "25",
+   "name": "Running jacket",
+   "category": "other",
+   "img": "",
+   "url": "",
+   "price": 599,
+   "sizes": {
+    "XXS": 1,
+    "S": 1,
+    "M": 2,
+    "L": 2,
+    "XL": 1
+   }
+  },
+  {
+   "id": "22",
+   "name": "Running t-shirt",
+   "category": "other",
+   "img": "",
+   "url": "",
+   "price": 269,
+   "sizes": {}
+  },
+  {
+   "id": "27",
+   "name": "Running t-shirt old",
+   "category": "other",
+   "img": "",
+   "url": "",
+   "price": 269,
+   "sizes": {
+    "XXS": 1,
+    "XS": 2,
+    "S": 2,
+    "L": 1,
+    "XL": 1
+   }
+  },
+  {
+   "id": "26",
+   "name": "Running vest",
+   "category": "other",
+   "img": "",
+   "url": "",
+   "price": 549,
+   "sizes": {}
+  },
+  {
+   "id": "34",
+   "name": "Buff",
+   "category": "other",
+   "img": "",
+   "url": "",
+   "price": 149,
+   "sizes": {}
+  },
+  {
+   "id": "28",
+   "name": "Champ hat",
+   "category": "other",
+   "img": "",
+   "url": "",
+   "price": 219,
+   "sizes": {
+    "S": 1,
+    "M": 5
+   }
+  },
+  {
+   "id": "35",
+   "name": "Keps",
+   "category": "other",
+   "img": "",
+   "url": "",
+   "price": 299,
+   "sizes": {
+    "Onesize": 11
+   }
+  },
+  {
+   "id": "31",
+   "name": "Prologue headband",
+   "category": "other",
+   "img": "",
+   "url": "",
+   "price": 99,
+   "sizes": {
+    "S": 1,
+    "M": 15
+   }
+  },
+  {
+   "id": "32",
+   "name": "Prologue headband plus",
+   "category": "other",
+   "img": "",
+   "url": "",
+   "price": 119,
+   "sizes": {}
+  },
+  {
+   "id": "29",
+   "name": "Race hat",
+   "category": "other",
+   "img": "",
+   "url": "",
+   "price": 219,
+   "sizes": {}
+  },
+  {
+   "id": "33",
+   "name": "Race headband",
+   "category": "other",
+   "img": "",
+   "url": "",
+   "price": 99,
+   "sizes": {}
+  },
+  {
+   "id": "30",
+   "name": "Sprint headband",
+   "category": "other",
+   "img": "",
+   "url": "",
+   "price": 69,
+   "sizes": {
+    "S": 27,
+    "M": 17
+   }
+  },
+  {
+   "id": "36",
+   "name": "3/4 nylon ol-byxor",
+   "category": "other",
+   "img": "",
+   "url": "",
+   "price": 200,
+   "sizes": {
+    "130": 1,
+    "XS": 0,
+    "S": 4
+   }
+  },
+  {
+   "id": "37",
+   "name": "3/4 tights",
+   "category": "other",
+   "img": "",
+   "url": "",
+   "price": 200,
+   "sizes": {
+    "XS": 1
+   }
+  },
+  {
+   "id": "41",
+   "name": "Långa OL tights",
+   "category": "other",
+   "img": "",
+   "url": "",
+   "price": 200,
+   "sizes": {
+    "S": 1,
+    "M": 1
+   }
+  },
+  {
+   "id": "40",
+   "name": "Running pants",
+   "category": "other",
+   "img": "",
+   "url": "",
+   "price": 200,
+   "sizes": {
+    "XS": 1,
+    "L": 0
+   }
+  },
+  {
+   "id": "42",
+   "name": "Terminator flex",
+   "category": "other",
+   "img": "",
+   "url": "",
+   "price": null,
+   "sizes": {
+    "M": 1
+   }
+  },
+  {
+   "id": "39",
+   "name": "Thermo Tights",
+   "category": "other",
+   "img": "",
+   "url": "",
+   "price": 400,
+   "sizes": {
+    "S": 1
+   }
+  },
+  {
+   "id": "38",
+   "name": "Överdrgasbyxor gamla oversize",
+   "category": "other",
+   "img": "",
+   "url": "",
+   "price": 200,
+   "sizes": {
+    "XXS": 1,
+    "XS": 3,
+    "XXL": 1
+   }
+  }
+ ]
+}
